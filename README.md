@@ -2,30 +2,30 @@
 
 <p align="center">
   <b>DevOps Tech Lead &nbsp;·&nbsp; Platform Engineer &nbsp;·&nbsp; SRE</b><br>
-  8 years owning infra end to end — architecture → IaC → CI/CD → observability → on-call —<br>
-  and leading the teams behind it. These days I'm pointing all of it at one thing:<br>
-  <b>making AI safe and fast to ship in production.</b><br>
+  A decade running production infrastructure at scale, from sysadmin roots to internal developer platforms.<br>
+  The newest chapter: building the platform layer that makes AI safe to ship.<br>
   <sub>Barcelona 🇪🇸 · still <code>kubectl get pods</code>-ing at midnight</sub>
 </p>
 
 ---
 
-### 🤖 The AI path I'm on
+### 🧭 What I do
 
-Where I'm investing now — building the platform layer that makes AI actually shippable:
-
-- **AI/ML platforms** — agentic AI on **AWS Bedrock & Bedrock Agents**, **GPU scheduling on Kubernetes** (NVIDIA Run:ai + Karpenter), vector DBs (**Pinecone, Neo4j**) for RAG & similarity search — all delivered as Terraform/Terragrunt IaC.
-- **Agentic SDLC** — spec-driven development (GitHub Spec Kit), multi-agent orchestration, and human-in-the-loop guardrails that keep AI-generated code reviewed, scanned, and production-ready.
-- **[Promtect](https://github.com/Amitk3293/homebrew-tap)** — my OSS: a local-first proxy (Rust) that strips secrets out of AI coding tools' traffic *before* they reach the LLM, then restores them on the way back. Local, free, open source.
+- **DevOps Tech Lead at [Tikal](https://www.tikalk.com/).** Embedded technical lead for startups and enterprises. I own cloud architecture, engineering standards, reliability and DevEx, mentor the teams, and lead Tikal's DevOps Tech Radar (tech strategy across orgs like CyberArk, Redis, Bluevine).
+- **Platform engineering at scale.** Internal developer platforms (Port.io, Crossplane, GitOps), golden paths, and ephemeral environments. Dozens of production Kubernetes clusters across EKS, AKS and GKE, multi-cloud, with the SLOs and on-call to keep them honest.
+- **Roots in the trenches.** Years of sysadmin, SRE and infrastructure work before "platform engineering" was even a job title. I've carried the pager, not just drawn the diagram.
+- 🏆 **Terragrunt Ambassador**, recognized by Gruntwork for Terraform and Terragrunt at scale. I also write about platform engineering on [Medium](https://medium.com/@amitkarni3293).
 
 ---
 
-### 🧭 The DevOps foundation underneath it
+### 🤖 What's new: the AI layer
 
-- **DevOps Tech Lead @ [Tikal](https://www.tikalk.com/)** — embedded technical lead for startups & enterprises. I own cloud architecture, engineering standards, reliability and DevEx, mentor the engineers, and lead Tikal's **DevOps Tech Radar** (tech strategy across orgs like CyberArk, Redis, Bluevine).
-- **Platform engineering** — internal developer platforms (Port.io, Crossplane, GitOps), golden paths, and ephemeral environments that turn "provisioning takes days" into "provisioning takes a coffee."
-- **Production at scale** — dozens of K8s clusters across EKS · AKS · GKE, multi-cloud, with the SLOs and on-call to keep them honest.
-- 🏆 **Terragrunt Ambassador** · I write about platform engineering on [Medium](https://medium.com/@amitkarni3293) · and run a small AI-automation studio, [AK Solutions](https://aksolutions.io).
+The newest layer on top of all that. Building the infrastructure that makes AI actually shippable:
+
+- **AI/ML platforms.** Agentic AI on AWS Bedrock and Bedrock Agents, GPU scheduling on Kubernetes (NVIDIA Run:ai, Karpenter), vector databases (Pinecone, Neo4j) for RAG and similarity search, all delivered as Terraform/Terragrunt IaC.
+- **Agentic SDLC.** Spec-driven development (GitHub Spec Kit), multi-agent orchestration, and human-in-the-loop guardrails that keep AI-generated code reviewed, scanned and production-ready.
+- **[Promtect](https://github.com/Amitk3293/homebrew-tap).** My OSS: a local-first proxy (Rust) that strips secrets out of AI coding tools' traffic before they reach the LLM, then restores them on the way back.
+- **[AK Solutions](https://aksolutions.io).** My AI-automation studio, where the platform thinking meets real AI delivery for engineering teams.
 
 ---
 
